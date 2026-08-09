@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alex Rivera — Product Designer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main>
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="hero">
+
+        <div class="hero-image"></div>
+        <div class="hero-overlay"></div>
+
+        <nav class="navbar">
+            <div class="logo">ALEX RIVERA</div>
+            <div class="nav-links">
+                <a href="#work">WORK</a>
+                <a href="#about">ABOUT</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+        </nav>
+
+        <div class="hero-content">
+            <h1>
+                Product design that<br>
+                gets out of the way.
+            </h1>
+            <p>Portfolio — 2024</p>
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT — fade-in section
+    ========================== -->
+
+    <section class="about curtain-fade">
+
+        <div class="about-content">
+
+            <div class="curtain-fade__slide">
+                <div class="section-label">
+                    <span></span> ABOUT
+                </div>
+
+                <h2>
+                    I design calm, usable products
+                    for teams who move fast.
+                </h2>
+
+                <p>
+                    Five years across fintech and
+                    developer tools. I care about the
+                    details most people skip — loading
+                    states, empty states, the third
+                    click. Currently open to full-time
+                    roles and select freelance work.
+                </p>
+
+                <a href="#work" class="about-button">SEE THE WORK ↓</a>
+            </div>
+
+            <div class="curtain-fade__image about-image">
+                <img src="images/portrait.jpg" alt="Alex Rivera">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         WORK — curtain card stack
+    ========================== -->
+
+    <section id="work" class="work-stack curtain-stack" data-radius="32">
+
+        <article class="curtain-card">
+            <img class="curtain-card__media" src="images/work-1.jpg" alt="Ledger — expense tracking app">
+            <div class="curtain-card__text">
+                <span class="work-number">01 / PRODUCT DESIGN</span>
+                <h3>Ledger</h3>
+                <p>
+                    A expense-tracking app for small teams,
+                    redesigned end to end — onboarding,
+                    reporting, and a mobile capture flow.
+                </p>
+                <a href="#">VIEW CASE STUDY ↗</a>
+            </div>
+        </article>
+
+        <article class="curtain-card">
+            <img class="curtain-card__media" src="images/work-2.jpg" alt="Northbeam — analytics dashboard">
+            <div class="curtain-card__text">
+                <span class="work-number">02 / PRODUCT DESIGN</span>
+                <h3>Northbeam</h3>
+                <p>
+                    A dense analytics dashboard made
+                    scannable — new information hierarchy,
+                    a faster filter model, dark mode.
+                </p>
+                <a href="#">VIEW CASE STUDY ↗</a>
+            </div>
+        </article>
+
+        <article class="curtain-card">
+            <img class="curtain-card__media" src="images/work-3.jpg" alt="Fielder — field service scheduling">
+            <div class="curtain-card__text">
+                <span class="work-number">03 / PRODUCT DESIGN</span>
+                <h3>Fielder</h3>
+                <p>
+                    Scheduling software for field crews.
+                    Rebuilt the calendar view from scratch
+                    to handle 10x the daily job volume.
+                </p>
+                <a href="#">VIEW CASE STUDY ↗</a>
+            </div>
+        </article>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT — single-card
+         curtain reveal over Work
+    ========================== -->
+
+    <section id="contact" class="contact-stack curtain-stack" data-radius="0">
+
+        <div class="curtain-card">
+            <img class="curtain-card__media" src="images/contact.jpg" alt="">
+            <div class="curtain-card__text contact-text">
+                <h2>
+                    Let's build something<br>
+                    worth using.
+                </h2>
+                <p>Open to full-time roles and select freelance work.</p>
+                <a href="mailto:hello@alexrivera.design" class="contact-button">
+                    hello@alexrivera.design ↗
+                </a>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- Loaded from the standalone curtain-stack repo via CDN,
+     not vendored here — this file is the real, published
+     library, not a local copy. -->
+<script src="https://cdn.jsdelivr.net/gh/deepakanandap-arch/curtain-stack@main/curtain-stack.js"></script>
+
+</body>
+</html>
